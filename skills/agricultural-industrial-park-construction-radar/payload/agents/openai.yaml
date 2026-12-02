@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农业产业园建设招投标商机雷达"
+display_name_en: "Agricultural Industrial Park Construction Radar"
+short_description: "查农业产业园厂房温室、基础设施与EPC总承包建设商机"
+description: "面向建筑施工、市政与钢结构企业及勘察设计监理单位发现农业产业园工程建设招投标线索；覆盖现代农业产业园、农产品加工园、农业科技园与田园综合体的厂房温室、道路管网、仓储冷链、给排水电气与配套用房的新建改扩建及EPC总承包、设计施工监理分标；默认查全国近30个自然日第1页，排除园区运营招商、农业生产作业、农资农产品采购、非农产业园与普通仓储物流及平台软件单采，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-industrial-park-construction-radar 查询农业产业园建设商机，并保留园区类型、建设内容与规模、工程形态与标段、金额口径、资格条件与配套服务分标的核验状态。"
+examples_zh:
+  - "查全国近30天现代农业产业园和农产品加工园建设工程项目，先看第1页。"
+  - "查山东、河南、四川的农业产业园标准厂房、温室大棚和EPC总承包施工商机。"
+  - "分析近6个月农业产业园建设中标线索，说明建设内容、金额口径和样本限制。"
+examples_en:
+  - "Find nationwide modern agricultural park and agro-processing park construction projects from the past 30 days, starting with page one."
+  - "Find agricultural park standard workshop, greenhouse and EPC construction opportunities in Shandong, Henan and Sichuan."
+  - "Analyze six months of agricultural park construction awards, stating scope, amount basis and sample limits."
+interface:
+  display_name: "农业产业园建设招投标商机雷达"
+  short_description: "查农业产业园厂房温室、基础设施与EPC总承包建设商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-industrial-park-construction-radar 查询农业产业园建设商机。"
